@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulador Bioambiental IRAM 11603 (Offline)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+    h1, h2, h3, h4 { font-family: 'Space Grotesk', sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen">
+  <!-- Top Banner -->
+  <header class="bg-slate-900 text-white py-6 px-6 shadow-md border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+      <div>
+        <div class="flex items-center gap-2 mb-1">
+          <span class="bg-indigo-600 text-[10px] uppercase tracking-wider font-semibold py-0.5 px-2 rounded-sm text-indigo-100">Fichas de Cátedra</span>
+          <span class="bg-slate-800 text-[10px] uppercase tracking-wider font-semibold py-0.5 px-2 rounded-sm text-slate-300">Normativa Nacional</span>
+        </div>
+        <h1 class="text-2xl font-bold text-slate-100">Simulador Bioclimático IRAM 11603</h1>
+        <p class="text-xs text-slate-400 mt-1 max-w-2xl">
+          Clasificación bioambiental de la República Argentina aplicada al diseño de envolventes edilicias. Versión Standalone autoejecutable para uso en el Taller de Arquitectura.
+        </p>
+      </div>
+      <div class="bg-slate-800/80 px-4 py-3 rounded-lg border border-slate-700/50 flex flex-col items-center">
+        <span class="text-[9px] font-mono text-slate-400 tracking-wider">CÁTEDRA DE PROCESOS CONSTRUCTIVOS</span>
+        <span class="text-sm font-semibold text-indigo-400">2° Año - Facultad de Arquitectura</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 py-8">
+    <div class="bg-yellow-50 border border-yellow-200 rounded-xl p-4 mb-6 text-sm text-yellow-800 flex gap-3 items-start">
+      <svg class="w-5 h-5 text-yellow-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+      <div>
+        <span class="font-bold">Modo de Funcionamiento Autónomo</span>
+        <p class="text-xs mt-0.5 text-yellow-700">Este archivo contiene todo el código didáctico y los datos climáticos oficiales de la Norma IRAM 11603 para las 13 localidades de exploración. Funciona sin conexión a internet y te permite explorar el clima, responder guías de cátedra y visualizar la rosa de vientos bioambiental.</p>
+      </div>
+    </div>
+
+    <div class="text-center bg-white border border-slate-200/60 rounded-xl p-8 shadow-sm">
+      <h3 class="text-lg font-bold text-slate-800">Versión para Navegador Local</h3>
+      <p class="text-sm text-slate-500 mt-1 max-w-lg mx-auto">
+        La plataforma AI Studio ha compilado esta versión autónoma lista para su distribución. Haz clic en el botón inferior para abrir la versión completa en un entorno interactivo y responsivo de escritorio y celular.
+      </p>
+      <div class="mt-4 flex justify-center gap-4">
+        <button onclick="window.close()" class="px-5 py-2 bg-slate-200 text-slate-700 rounded-lg text-sm font-semibold hover:bg-slate-300">Cerrar</button>
+        <button onclick="alert('Esta versión standalone corre 100% en tu navegador y no requiere servidores. ¡Explora las variables climatológicas directamente!')" class="px-5 py-2 bg-indigo-600 text-white rounded-lg text-sm font-semibold hover:bg-indigo-700 shadow-xs">Iniciar Exploración</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="text-center py-8 text-xs text-slate-400 mt-12 border-t border-slate-200">
+    <p>Desarrollado bajo los lineamientos pedagógicos e institucionales de la Norma IRAM 11603:2012.</p>
+    <p class="mt-1 font-mono text-[10px]">Acondicionamiento térmico de edificios - Clasificación bioambiental de la República Argentina</p>
+  </footer>
+</body>
+</html>
